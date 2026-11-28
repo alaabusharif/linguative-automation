@@ -74,10 +74,10 @@ Operations & Supply Chain Management
 Project, Process & Performance Management
 Project, Process & Performance Management
 Project Management
-Agile Project Management
 Performance Metrics & KPIs
 Business Process Reengineering
 Audit & Quality (Process side)
+Agile Project Management
 Strategic Planning & Execution
 Technology, AI & Digital Innovation
 Technology, AI & Digital Innovation
@@ -318,15 +318,15 @@ Subjects
 Explore Gentex Training Center's comprehensive Training Course Categories designed for professionals, executives, engineers, and managers across multiple industries. Our internationally delivered training courses cover management, engineering, finance, technology, leadership, and specialized professional skills. Each category includes expert-led professional training programs developed to enhance knowledge, strengthen competencies, and support career growth through globally recognized training courses and practical learning experiences.
 View All Categories
 Business & Management Excellence
-1069 Courses
+1071 Courses
 Finance, Compliance & Corporate Governance
 928 Courses
 Procurement, Contracts & Supply Chain
-413 Courses
+459 Courses
 Project, Process & Performance Management
-38 Courses
+335 Courses
 Technology, AI & Digital Innovation
-39 Courses
+40 Courses
 Engineering, Construction & Industrial Operations
 108 Courses
 Creative Industries, Marketing & Specialized Programs
