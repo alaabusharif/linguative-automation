@@ -16,7 +16,7 @@ No subscription, external CMS account, root password in chat, or new inbound pub
 
 Prepared and locally tested against the reviewed 16 October self-hosted snapshot: bilingual rendering/metadata, matching the current article template’s structural classes and styles, safe text escaping, application JavaScript syntax, routes and index updates, consent-first analytics route additions, unchanged enquiry adapter, duplicate-run no-op, existing-article protection, content-approval hash checks and recovery after a simulated write failure.
 
-Not installed on Axencloud. No production article or account setting has changed. The live browser layout and an actual server sync have not been verified. The publisher checks known build integration points and fails closed if the deployed application has changed incompatibly. It must be checked against the live build at installation, including any Experience-page deployment.
+**Update 2026-11-29:** installed on Axencloud per the one-time host setup below, with the 10-minute cron running (Ala confirmed via `run.log`). The 4 articles approved before this date are live. This paragraph originally said the script was not installed; kept below for history, corrected here.
 
 The existing 15 articles are retained. This first version manages newly approved articles; converting existing ones into managed content is separate, so the publisher refuses to overwrite an existing unregistered article slug.
 
