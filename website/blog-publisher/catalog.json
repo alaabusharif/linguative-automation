@@ -869,7 +869,7 @@
     },
     {
       "slug": "bilingual-event-signage-screen-content",
-      "status": "draft",
+      "status": "approved",
       "en": {
         "title": "How to Brief Bilingual Event Signage and Screen Content",
         "description": "A practical brief for Arabic-English event signage and screens: control content, approvals, RTL layout, file formats, changes and final checks.",
@@ -1107,8 +1107,12 @@
         ],
         "ctaLabel": "ناقش موجز محتوى فعاليتك باللغتين ↗",
         "quoteService": "event-conference-management"
+      },
+      "approval": {
+        "by": "Ala",
+        "record": "",
+        "content_sha256": "a6348412bc65017333c084d33fc4bbb6d04d4eaac8fb2281bde4968e04bf298b"
       }
     }
-
   ]
 }
