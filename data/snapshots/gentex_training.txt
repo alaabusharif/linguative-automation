@@ -361,7 +361,7 @@ New York
 California
 Texas
 Toronto
-28
+29
 Cities
 Vienna - Austria
 Sydney - Australia
@@ -370,6 +370,7 @@ Brussels - Belgium
 Zurich - Switzerland
 Geneva - Switzerland
 Prague - Czech Republic
+Dusseldorf - Germany
 Berlin - Germany
 Munich - Germany
 Copenhagen - Denmark
@@ -476,14 +477,6 @@ Public Courses
 (12)
 View All Public Courses
 Meet peers worldwide, learn together, and grow through interactive, professionally led training sessions.
-Regulatory Compliance
-Fundamentals of Telecommunications Regulation
-Online
-30 - 04 Dec 2026
-Interpersonal Skills & Self-Development
-Professional Skills in University Academic Advising
-Tokyo - Japan
-30 - 04 Dec 2026
 Administration & Secretarial
 Advanced Office Administration Techniques
 Doha - Qatar
@@ -508,13 +501,13 @@ Banking & Financial Services
 Credit Risk Management in Financial Institutions
 Istanbul - Turkey
 08 - 12 Aug 2027
-Governance, Risk & Compliance
-Strategic Corporate Governance
-London - UK
-09 - 13 Aug 2027
 Legal, Contracts, and Procurement
 Mastering Contracts Management – The Oxford MBA
 Kigali - Rwanda
+09 - 13 Aug 2027
+Governance, Risk & Compliance
+Strategic Corporate Governance
+London - UK
 09 - 13 Aug 2027
 Banking & Financial Services
 Credit Risk Management in Financial Institutions
@@ -524,6 +517,14 @@ Operations & Supply Chain Management
 Global Supply Chain Strategy & Risk Management
 Singapore - Singapore
 20 - 24 Sep 2027
+Operations & Supply Chain Management
+Supply Chain Resilience and Risk Management
+London - UK
+27 - 01 Oct 2027
+Operations & Supply Chain Management
+Global Supply Chain Strategy & Risk Management
+Singapore - Singapore
+04 - 08 Oct 2027
 Discover Gentex Training Center's professional training courses delivered through International Training Courses, Online Training Programs, and In-House Training solutions. Our expert-led programs support organizations and professionals with flexible, globally recognized training courses designed for real-world skills development.
 International Training Courses
 Internationally recognized training programs designed to create measurable impact and support professional growth worldwide.
