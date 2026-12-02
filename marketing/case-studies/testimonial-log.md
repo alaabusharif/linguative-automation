@@ -49,3 +49,18 @@ REPO PRIVACY: this repo is public. Entries here never name a client, contact, or
 - The three deals flagged 2026-10-15/24/31/11-07 (International Trade Centre, SAFU/Croatia, Diakonie Katastrophenhilfe) are unchanged in HubSpot this week — still flagged for Ala to verify before any draft.
 - The review-ask job flagged 2026-11-07 with no matching HubSpot record is still untracked in HubSpot — still flagged for Ala to confirm it's logged.
 - No case studies drafted this week — no client newly added to the approved-to-name-publicly list.
+
+## 2026-11-21
+
+- No new HubSpot deals moved to "Closed Won" this window; the three deals flagged 2026-10-15/24/31/11-07 (International Trade Centre, SAFU/Croatia, Diakonie Katastrophenhilfe) are unchanged, and the AI-forum deal (521589866696) is still unchanged at "Proposal Drafted."
+- No new completion/thank-you signals found in Gmail this window. No drafts, no case studies this week.
+
+## 2026-12-02
+
+(Catch-up run — the previous scheduled run on 2026-11-28 did not fire. See repo history for why.)
+
+- **HubSpot deal 542185408719** (an international development-program client, interpretation event delivered 23 November) — Ala sent his own after-event thank-you and invoice the same day, but the only reply so far is the client rejecting the invoice format (needs a QR code or Fawtara e-invoice) — an administrative hold, not a service complaint, but no positive feedback signal yet either. No after-event/review-ask draft written this week since there's no happy signal to build on yet; worth another look once the invoice is resolved and/or a reply comes in.
+- **HubSpot deal 547537157334** (a government agency's sealed-bid tender for an event) — marked "Closed Won," but its own HubSpot description notes this RFQ was found only on its submission deadline day and flags the outcome itself as unconfirmed (physical sealed-envelope submission, no email confirmation of award). No Gmail correspondence since the submission deadline. Flagged for Ala to verify — this doesn't look like a confirmed, delivered job, so no after-event draft was written.
+- **HubSpot deal 521589866696** (the AI-forum event, logged 2026-11-07/14) — still stuck at "Proposal Drafted" despite being delivered and twice thanked for; flagged again as a CRM data-quality issue.
+- The three other deals flagged since 2026-10-15 (International Trade Centre, SAFU/Croatia, Diakonie Katastrophenhilfe) are unchanged — still flagged for Ala to verify.
+- No case studies drafted this week — no client newly added to the approved-to-name-publicly list.
