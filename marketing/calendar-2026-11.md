@@ -14,11 +14,16 @@
 | 8 | Nov 26 Thu | LNG-SOC-2026-026 | Translation | Finance/report teams publishing multilingual documents | EN | Video | Precision in Financial Documents: motion typography/neutral mockups; no confidential paperwork | Request translation |
 | 9 | Nov 29 Sun | LNG-SOC-2026-027 | Media production | Marketing teams needing event/corporate photos | EN | Static | Make the Work Visible: real approved photographs with permission checks | Ask about photography |
 | 10 | Dec 1 Tue | LNG-SOC-2026-028 | Transcription/language content | Research/programme teams with interviews and reporting | AR | Video | رحلة التسجيل إلى النص: recording-to-transcript explanatory typography with native RTL | اطلب خدمة التفريغ |
+| 11 | Dec 6 Sun | LNG-SOC-2026-029 | Branding and visibility | Event organizers/corporate marketing teams needing consistent on-site branding across a venue | EN | Static | Your Brand, Everywhere Guests Look: badges, lanyards, stage and signage as one coherent system, not scattered printouts | Request branding options |
+| 12 | Dec 8 Tue | LNG-SOC-2026-030 | Standalone AV | Venue/event operations needing dependable sound or hybrid setup without an interpretation requirement | EN | Video | Not Every Event Needs Interpreters — Some Just Need Great Sound: honest real hardware/demo, no forced interpretation upsell | Enquire about AV hire |
+| 13 | Dec 10 Thu | LNG-SOC-2026-031 | Event management/production | Corporate and institutional teams in Jordan planning a full event from scratch | AR | Static | من الفكرة إلى الحدث المتكامل: planning, staging and on-site coordination as one accountable service, not fragmented vendors | اطلب خدمة تنظيم الفعاليات |
+
+**Note on #029–031 (added 2026-12-02):** Ala said "go ahead and plan for next week" when this routine flagged the calendar had no row past #028 — these three extend the rotation one more week under the same Nov 8 pillar/allocation rules (no adjacent same pillar, revisit underrepresented services, keep roughly 7:3 EN:AR and 6:4 static:video across the rolling window). Briefs/assets are NOT yet produced; these are planning rows only, same as #020–028 were before their own production runs.
 
 ## Allocation checks
-- Format: six Static (1,3,4,6,7,9), four Video (2,5,8,10).
-- Language: seven EN (1,2,4,5,6,8,9), three AR (3,7,10).
-- Seven pillars represented; no adjacent same-pillar masters. No fixed income-percentage claim. Next 4 masters should revisit underrepresented services without repeating consecutive pillars.
+- Rolling 13 (rows 1–13): Static = 1,3,4,6,7,9,11,13 (8); Video = 2,5,8,10,12 (5).
+- Rolling 13 language: EN = 1,2,4,5,6,8,9,11,12 (9); AR = 3,7,10,13 (4). Close to the 7:3 ratio scaled up; slightly EN-heavy this batch to balance #030's AV-standalone English brief against #031's Arabic event-production brief.
+- All seven service pillars now covered at least once across rows 1–13. Pillar counts: Translation 2, Transcription 2, Media production 2, Branding 2, Standalone AV 2, Event production 2, Interpretation 1 — no pillar at or above the three-post cap. No adjacent same-pillar masters (checked through #028→029→030→031). No fixed income-percentage claim. Masters after #031 should prioritize Interpretation and Translation (least-recent turns) without repeating consecutive pillars.
 - Video-specific channels: 1080x1920 Reels/Shorts. Static Instagram/Facebook core 1080x1350; LinkedIn 1080x1350 or suitable document carousel; GBP 1200x900. Adapt only where suitable, and check active channel connections before scheduling.
 - Use genuine approved Drive media when available; do not use invented equipment/client identity; static typography-led concepts can dispense with new photo generation.
 - Existing logo files, exact palette and proper professional font licensing must pass QA. Arabic right-to-left layout and native copy; no mechanically translated copy.
