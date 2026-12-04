@@ -535,6 +535,10 @@ Enhance organizational capability through structured, customized in-house traini
 Articles
 View All Articles
 Explore expert articles, practical insights, industry trends, and professional development tips from Gentex Training Center to support continuous learning.
+04 Dec 2026
+MCP Security for Enterprise AI: Managing Tool Access, Authorization and Data Exposure
+Discover MCP security risks, OAuth authorization, AI agent access controls and practical strategies to protect enterprise systems and sensitive data
+Read more
 30 Nov 2026
 AI Fraud Detection in Financial Institutions: A Practical Guide to Smarter, Faster Fraud Prevention
 Discover how AI fraud detection helps financial institutions identify suspicious transactions, reduce fraud risks and strengthen banking security.
@@ -542,10 +546,6 @@ Read more
 23 Nov 2026
 IFRS 18 Implementation Readiness: A Practical 2026 Checklist for Finance and Reporting Teams
 Prepare for IFRS 18 implementation with a 2026 checklist for finance teams from Gentex Training Center.
-Read more
-18 Nov 2026
-IFRS S1 and S2 Implementation: A Practical Readiness Guide for Boards and Finance Leaders
-Learn how to implement IFRS S1 and S2 with a practical guide to sustainability reporting, board oversight, climate disclosures, and organizational readiness.
 Read more
 Frequently Asked Questions
 What is Gentex Training Center?
