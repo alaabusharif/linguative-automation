@@ -24,9 +24,9 @@ Brussels - Belgium
 Zurich - Switzerland
 Geneva - Switzerland
 Prague - Czech Republic
+Dusseldorf - Germany
 Berlin - Germany
 Munich - Germany
-Copenhagen - Denmark
 America
 Asia
 Africa
@@ -116,9 +116,9 @@ Brussels - Belgium
 Zurich - Switzerland
 Geneva - Switzerland
 Prague - Czech Republic
+Dusseldorf - Germany
 Berlin - Germany
 Munich - Germany
-Copenhagen - Denmark
 View All ...
 America
 America
@@ -221,26 +221,26 @@ Entertainment & Leisure
 Customized Short Courses
 Conferences
 City
-Georgia, Atlanta - USA
-Arizona, Phoenix - USA
-Texas, Houston - USA
-Dar es Salaam - Tanzania
-Washington, Seattle - USA
+Florida, Miami - USA
+Saint Petersburg - Russia
+Oklahoma, Oklahoma City - USA
 Ohio, Columbus - USA
 Nevada, Las Vegas - USA
 Michigan, Detroit - USA
 Indiana, Indianapolis - USA
-Beirut - Lebanon
-Florida, Miami - USA
+Georgia, Atlanta - USA
 Florida, Orlando - USA
-Saint Petersburg - Russia
-Oklahoma, Oklahoma City - USA
+Beirut - Lebanon
 Colorado, Denver - USA
 Damascus - Syria
 Marbella - Spain
 Riyadh - Saudi Arabia
 Prague - Czech Republic
 Pennsylvania, Philadelphia - USA
+Arizona, Phoenix - USA
+Texas, Houston - USA
+Dar es Salaam - Tanzania
+Washington, Seattle - USA
 Amsterdam - Netherlands
 Berlin - Germany
 London - UK
@@ -291,14 +291,14 @@ New York, New York City - USA
 Illinois, Chicago - USA
 Washington, DC - USA
 Toronto - Canada
+Winnipeg - Canada
+Dusseldorf - Germany
 Papua New Guinea
 Johannesburg
-Winnipeg - Canada
 All Duration
 5 Days
 10 Days
 Month
-November 2026
 December 2026
 January 2027
 February 2027
@@ -310,6 +310,7 @@ July 2027
 August 2027
 September 2027
 October 2027
+November 2027
 Search
 Reset Filters
 Categories
@@ -318,19 +319,19 @@ Subjects
 Explore Gentex Training Center's comprehensive Training Course Categories designed for professionals, executives, engineers, and managers across multiple industries. Our internationally delivered training courses cover management, engineering, finance, technology, leadership, and specialized professional skills. Each category includes expert-led professional training programs developed to enhance knowledge, strengthen competencies, and support career growth through globally recognized training courses and practical learning experiences.
 View All Categories
 Business & Management Excellence
-1071 Courses
+1072 Courses
 Finance, Compliance & Corporate Governance
 928 Courses
 Procurement, Contracts & Supply Chain
 459 Courses
 Project, Process & Performance Management
-335 Courses
+405 Courses
 Technology, AI & Digital Innovation
-40 Courses
+239 Courses
 Engineering, Construction & Industrial Operations
 108 Courses
 Creative Industries, Marketing & Specialized Programs
-106 Courses
+107 Courses
 Partners in Learning
 Our Partners in Learning include leading companies and organizations that trust Gentex Training Center for high-quality training courses and professional development programs. Together, we deliver impactful training programs that support skills growth, leadership development, and organizational excellence.
 Cities
