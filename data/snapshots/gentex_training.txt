@@ -82,8 +82,8 @@ Strategic Planning & Execution
 Technology, AI & Digital Innovation
 Technology, AI & Digital Innovation
 Data Analytics
-AI & Business Intelligence
 Cybersecurity & Digital Safety
+AI & Business Intelligence
 Innovation Tools
 Digital Strategy & Platforms
 IT Management
@@ -327,7 +327,7 @@ Procurement, Contracts & Supply Chain
 Project, Process & Performance Management
 405 Courses
 Technology, AI & Digital Innovation
-275 Courses
+290 Courses
 Engineering, Construction & Industrial Operations
 108 Courses
 Creative Industries, Marketing & Specialized Programs

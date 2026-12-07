@@ -1,13 +1,76 @@
 Go directly to content
 Events
+City
+Online (1)
+Date
+Today
+Weekend
+Next week
+This month
+Sun
+Mon
+Tue
+Wed
+Thu
+Fri
+Sat
+29
+30
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+1
+2
+3
+4
+5
+6
+7
+8
+9
+Reset date
+Theme
+Libraries (1)
 Online events only
 Remove all
-{{listLength.length}} Events
-Filter ({{filterCount}})
-Filter
 A system error occurred. Please try again later.
-A system error occurred. Please try again later.
-There are currently no online events
+12.12.2026
+|
+6:00 PM
+Goethe Reading Circle
+Online reading circle / book discussion
+|
+Franz Kafka – The Trial
+Online
+Details
 - No events fit your search criteria -
 Show more
 |
