@@ -22,3 +22,15 @@ Checked pillars across the last 10 posts (#023-#032) and all existing articles: 
 - **Blog article swapped to match**: "What to Prepare Before Subtitling a Training or Event Video" (EN/AR), `status: "draft"`. The earlier Transcription draft (`prepare-recordings-accurate-transcription`) is marked `status: "deferred"` in catalog.json — kept for a later slot, not deleted.
 
 Both the Branding and Transcription builds for this slot are kept on disk for the record.
+
+## Image-quality correction rounds (same day, same slot)
+
+Three further rounds of direct feedback on the #032 Subtitling image itself:
+
+1. Ala: "Not a bad idea, but the image needs to be replaced with something clearer. The dark colors are not preferred." → rebuilt on an ivory/light background with a bright daylight AI-generated photo (same bordered-frame composition).
+2. Ala: "The image inside doesn't clearly rep subtitling." → added a real, readable bilingual caption overlay directly on the laptop screen in the photo ("Communication beyond language." / "التواصل بلا حدود لغوية.").
+3. Ala: "the image is again pretty fake looking." → recognized this as a structural problem with AI-photoreal generation itself, not a fixable detail (this was the 2nd AI photo in a row to be rejected as fake, even after fixing darkness and clarity). Abandoned AI-generated photos for this slot entirely and rebuilt as a pure CSS/HTML designed graphic: a navy "screen" panel with a play-button icon, a JS-generated audio-waveform, and the same real bilingual captions, on an ivory background. A designed graphic never claims photorealism, so it doesn't trigger the "looks fake" objection the way an imperfect AI photo does.
+
+**Lesson for future design work:** when an AI-generated photoreal image is rejected as "fake looking" a second time even after addressing the stated issue (lighting, clarity, etc.), don't try a third AI photo — switch to a pure CSS/HTML graphic/mockup composition instead.
+
+See `/mnt/project-files/social-posts/2026-12-13-032-subtitling/copy.md` for the full v1-v4 image history.
