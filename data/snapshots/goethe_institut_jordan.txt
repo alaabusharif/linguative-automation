@@ -7,6 +7,7 @@ Today
 Weekend
 Next week
 This month
+December 2026
 Sun
 Mon
 Tue
@@ -58,6 +59,7 @@ Sat
 9
 Reset date
 Theme
+Language (1)
 Libraries (1)
 Online events only
 Remove all
@@ -70,6 +72,15 @@ Online reading circle / book discussion
 |
 Franz Kafka – The Trial
 Online
+Details
+14.12.2026
+|
+6:00 PM
+Language Café
+Language Café
+|
+Practice German, meet people, and have relaxed conversations.
+Info-Zentrum Vorintegration
 Details
 - No events fit your search criteria -
 Show more
