@@ -11,3 +11,14 @@ Triggered by Ala's direct feedback (relayed via coordinator), outside the normal
 3. **Next blog article drafted:** "How to Prepare Recordings for Accurate Transcription" (EN + native Arabic), added to `website/blog-publisher/catalog.json` as `status: "draft"`. Needs Ala's approval before merge/publish, per CLAUDE.md working rules.
 
 Both outputs emailed to Ala and posted in-thread for his approval.
+
+## Follow-up correction (same day)
+
+Ala, immediately after reviewing the Transcription rebuild: "Again, stuck on the same services. Try the other services."
+
+Checked pillars across the last 10 posts (#023-#032) and all existing articles: Standalone AV, Event production, Interpretation, Translation, Media production, Transcription (×2 — #021, #028), Branding — the same 7-pillar set cycling tightly, with Transcription itself a repeat.
+
+- **#032 moved again, to Subtitling** — confirmed offered service, never featured in a post or article before. New bordered-frame composition, generic AI-generated video-editing scene. See `/mnt/project-files/social-posts/2026-12-13-032-subtitling/copy.md`.
+- **Blog article swapped to match**: "What to Prepare Before Subtitling a Training or Event Video" (EN/AR), `status: "draft"`. The earlier Transcription draft (`prepare-recordings-accurate-transcription`) is marked `status: "deferred"` in catalog.json — kept for a later slot, not deleted.
+
+Both the Branding and Transcription builds for this slot are kept on disk for the record.
