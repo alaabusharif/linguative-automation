@@ -1113,6 +1113,188 @@
         "record": "https://github.com/alaabusharif/linguative-automation/pull/167",
         "content_sha256": "a6348412bc65017333c084d33fc4bbb6d04d4eaac8fb2281bde4968e04bf298b"
       }
+    },
+    {
+      "slug": "prepare-recordings-accurate-transcription",
+      "status": "draft",
+      "en": {
+        "title": "How to Prepare Recordings for Accurate Transcription",
+        "description": "Get a cleaner, faster transcript: how to record interviews, focus groups and workshops, name your files, and brief the transcriber on speakers and terms.",
+        "summary": "A transcript is only as good as the recording and the brief behind it. A few decisions made before you hit record save hours of back-and-forth after.",
+        "intro": "Transcription quality starts before the first word is spoken: how the audio is captured, how speakers are identified, and what terminology the transcriber is told to expect. Get those three right and a transcript comes back clean, searchable and ready to use.",
+        "eyebrow": "Transcription",
+        "readingTime": "5 min read",
+        "sections": [
+          {
+            "heading": "Recording conditions decide the floor on accuracy",
+            "paragraphs": [
+              "No transcriber can recover words a microphone never captured. Overlapping speech, distant seating, air conditioning noise and a phone recorder left flat on a table are the most common causes of unusable passages. For an interview or small focus group, a dedicated recorder or lapel microphone close to each speaker outperforms a single device in the middle of the room.",
+              "For a panel or multi-speaker session, a direct feed from the sound system (rather than a room microphone picking up the PA through the air) removes most of the echo and crosstalk that otherwise forces a transcriber to guess. If interpretation equipment is already in use, the same audio infrastructure can usually provide a clean recording of the floor channel at no extra setup."
+            ],
+            "bullets": [
+              "One microphone per speaker where possible, or seating arranged so no one is more than arm's length from a mic.",
+              "A quiet room: close windows, turn off loud air conditioning, and silence phones.",
+              "A direct audio feed from the sound system for panels, not a room mic picking up speakers."
+            ]
+          },
+          {
+            "heading": "Name speakers before the session, not after",
+            "paragraphs": [
+              "A transcript that reads \"Speaker 1\" and \"Speaker 2\" throughout is far less useful than one with real names and roles attached to each line. Send a short speaker list in advance: full name, role or title, and, where it helps, a note on accent or language mix if the session will switch between languages.",
+              "If attendance is not fixed until the day, a seating chart or a quick voice sample at the start of the recording (\"this is [name], starting us off\") lets the transcriber match voices to names without guessing from context alone."
+            ]
+          },
+          {
+            "heading": "Give the transcriber a short glossary, the same way you would an interpreter",
+            "paragraphs": [
+              "Programme names, acronyms, product names and technical terms are exactly as hard for a transcriber to catch correctly as for an interpreter to render live. A one-page list of expected terms, spelled the way you want them in the final document, cuts down on guesswork and on a second review pass to fix names.",
+              "This is especially useful for donor or institutional reporting, where a misspelled programme name or acronym in a transcript can end up copied into a final report."
+            ]
+          },
+          {
+            "heading": "Decide the format before transcription starts, not after",
+            "paragraphs": [
+              "Verbatim (every word, including false starts and filler) and clean/intelligent verbatim (tidied for readability, false starts and filler removed) serve different purposes. Verbatim suits research that studies exactly how something was said; clean verbatim suits a report, minutes or a published quote. Decide which one you need before the work starts — reformatting after the fact is slower and costs more than specifying it upfront.",
+              "Also agree whether timestamps are needed (useful for matching a transcript back to a video or audio file) and whether the document should separate each speaker's turn into its own paragraph or run as continuous dialogue."
+            ]
+          },
+          {
+            "heading": "A worked example: a two-day workshop with a bilingual panel",
+            "paragraphs": [
+              "This is an illustrative planning scenario, not a Linguative project report. A two-day workshop in Amman has a bilingual panel on day one and smaller breakout discussions on day two.",
+              "For day one, a direct feed from the panel's microphones, a speaker list by name and role, and a short glossary of the programme's own terminology are shared with the transcription team before the session. For day two, each breakout group uses its own recorder, and a facilitator reads out names at the start of each recording so the transcriber can identify speakers without a seating chart.",
+              "Both days are delivered as clean verbatim with timestamps, since the organiser plans to pull quotes into a summary report rather than study speech patterns. Agreeing this upfront means the transcripts arrive ready to use, not needing a second pass to reformat or rename speakers."
+            ]
+          },
+          {
+            "heading": "Confidential material needs the same handling as any other sensitive file",
+            "paragraphs": [
+              "Interviews, focus groups and internal workshops often include names, opinions or information participants expect to stay within the project. Agree with the provider how recordings and transcripts are stored, shared and, if required, deleted after delivery, the same way you would for any other confidential document.",
+              "Linguative delivers transcription alongside interpretation, translation and conference technology, so the same team handling a recording can also prepare the written material that follows from it, under one agreed scope rather than separate handoffs."
+            ]
+          }
+        ],
+        "checklistTitle": "Before you send a recording for transcription",
+        "checklist": [
+          "Capture clean audio: close mic placement or a direct feed, quiet room.",
+          "Send a speaker list with names, roles and language notes in advance.",
+          "Provide a short glossary of programme names, acronyms and technical terms.",
+          "Decide verbatim vs. clean verbatim, and whether timestamps are needed.",
+          "Agree how recordings and transcripts will be stored and, if needed, deleted.",
+          "Name one contact who can answer a question about speakers or terminology."
+        ],
+        "faq": [
+          [
+            "Can a transcript be produced from a video file instead of audio?",
+            "Yes. The audio track is extracted and transcribed the same way; sending the original video also lets the transcriber check a speaker's identity visually if the audio alone is unclear."
+          ],
+          [
+            "What if some of the recording is in Arabic and some in English?",
+            "Say so in advance. A bilingual or code-switching recording should be flagged before work starts so the transcript can mark language changes clearly rather than guessing at a single language throughout."
+          ],
+          [
+            "How long does transcription usually take?",
+            "It depends on recording length, audio quality, number of speakers and the chosen format (verbatim takes longer to review than clean verbatim). Confirm a turnaround with the provider based on the actual file, not a general rule of thumb."
+          ]
+        ],
+        "relatedHeading": "Prepare the audio and the brief together",
+        "related": [
+          "transcription",
+          "simultaneous-interpretation",
+          "translation"
+        ],
+        "ctaLabel": "Ask about transcription ↗",
+        "quoteService": "transcription"
+      },
+      "ar": {
+        "title": "كيف تجهّز التسجيلات للحصول على تفريغ نصي دقيق",
+        "description": "تفريغ نصي أوضح وأسرع: كيفية تسجيل المقابلات وجلسات النقاش وورش العمل، وتسمية الملفات، وتزويد المفرّغ بأسماء المتحدثين والمصطلحات.",
+        "summary": "جودة التفريغ النصي تُحسم قبل بدء التسجيل بوقت طويل. بضعة قرارات بسيطة توفّر ساعات من المراجعة والتصحيح لاحقاً.",
+        "intro": "جودة التفريغ النصي لا تبدأ عند كتابة أول كلمة، بل عند طريقة تسجيل الصوت، وتحديد هوية كل متحدث، والمصطلحات التي يُفترض أن يعرفها المفرّغ مسبقاً. حين تُضبط هذه الأمور الثلاثة، يصلك نص نظيف وقابل للبحث وجاهز للاستخدام مباشرة.",
+        "eyebrow": "التفريغ النصي",
+        "readingTime": "٥ دقائق قراءة",
+        "sections": [
+          {
+            "heading": "جودة التسجيل تحدد سقف الدقة",
+            "paragraphs": [
+              "لا يستطيع أي مفرّغ نصي استرجاع كلمات لم يلتقطها الميكروفون أصلاً. تداخل الأصوات، وبُعد المقاعد، وضجيج التكييف، وجهاز تسجيل موضوع بشكل عشوائي على الطاولة، كلها أسباب شائعة لمقاطع يتعذّر تفريغها. في المقابلة أو مجموعة النقاش الصغيرة، يتفوق جهاز تسجيل مخصص أو ميكروفون قريب من كل متحدث على جهاز واحد في منتصف الغرفة.",
+              "أما في جلسة فيها عدة متحدثين، فإن أخذ التغذية الصوتية مباشرة من نظام الصوت (بدل ميكروفون يلتقط الصوت من الهواء) يزيل معظم الصدى والتداخل الذي يضطر المفرّغ عادة للتخمين بسببه. وإذا كانت معدات الترجمة الفورية مستخدمة أصلاً، يمكن غالباً الحصول على تسجيل نظيف لقناة القاعة من البنية الصوتية نفسها دون أي إعداد إضافي."
+            ],
+            "bullets": [
+              "ميكروفون لكل متحدث قدر الإمكان، أو ترتيب المقاعد بحيث لا يبعد أحد عن الميكروفون أكثر من مسافة الذراع.",
+              "غرفة هادئة: إغلاق النوافذ، إيقاف تكييف مزعج، وكتم الهواتف.",
+              "تغذية صوتية مباشرة من نظام الصوت في الجلسات متعددة المتحدثين، لا ميكروفون يلتقط الصوت من القاعة."
+            ]
+          },
+          {
+            "heading": "سمِّ المتحدثين قبل الجلسة، لا بعدها",
+            "paragraphs": [
+              "النص الذي يكتفي بذكر \"المتحدث ١\" و\"المتحدث ٢\" طوال الوقت أقل فائدة بكثير من نص يحمل أسماء وصفات حقيقية لكل سطر. أرسل قائمة مختصرة بالمتحدثين مسبقاً: الاسم الكامل، الصفة أو المنصب، وملاحظة عن اللهجة أو تبديل اللغة إن كانت الجلسة ستنتقل بين أكثر من لغة.",
+              "وإذا لم يكن الحضور محسوماً حتى يوم الجلسة، فإن مخططاً للمقاعد أو مقطعاً صوتياً قصيراً في بداية التسجيل (\"معكم [الاسم]، سأبدأ الجلسة\") يتيح للمفرّغ مطابقة الأصوات بالأسماء دون تخمين."
+            ]
+          },
+          {
+            "heading": "زوّد المفرّغ بمسرد مصطلحات مختصر، تماماً كما تفعل مع المترجم الفوري",
+            "paragraphs": [
+              "أسماء البرامج والاختصارات وأسماء المنتجات والمصطلحات التقنية صعبة على المفرّغ بقدر صعوبتها على المترجم الفوري أثناء الجلسة الحية. قائمة من صفحة واحدة بالمصطلحات المتوقعة، مكتوبة بالشكل الذي تريده في النسخة النهائية، تقلل من التخمين ومن الحاجة إلى مراجعة ثانية لتصحيح الأسماء.",
+              "وهذا مفيد بشكل خاص في التقارير المؤسسية أو تقارير الجهات المانحة، حيث قد ينتقل خطأ في اسم برنامج أو اختصار من التفريغ النصي إلى التقرير النهائي دون ملاحظة."
+            ]
+          },
+          {
+            "heading": "حدّد الصيغة قبل بدء التفريغ، لا بعده",
+            "paragraphs": [
+              "التفريغ الحرفي (كل كلمة، بما فيها التلعثم والكلمات الزائدة) والتفريغ المنقّح (الذي يُهذَّب لسهولة القراءة، وتُحذف منه الكلمات الزائدة) يخدمان غرضين مختلفين. الحرفي يناسب أبحاثاً تدرس طريقة الحديث نفسها، أما المنقّح فيناسب تقريراً أو محضر اجتماع أو اقتباساً منشوراً. حدّد ما تحتاجه قبل بدء العمل؛ فإعادة الصياغة لاحقاً أبطأ وأكلف من تحديدها مسبقاً.",
+              "اتفق أيضاً على ما إذا كانت الطوابع الزمنية مطلوبة (مفيدة لربط النص بملف الصوت أو الفيديو)، وما إذا كان المستند سيفصل كل مداخلة في فقرة مستقلة أم يسير كحوار متصل."
+            ]
+          },
+          {
+            "heading": "مثال توضيحي: ورشة عمل من يومين بجلسة نقاش ثنائية اللغة",
+            "paragraphs": [
+              "هذا سيناريو توضيحي للتخطيط، وليس تقريراً عن مشروع فعلي لشركة الإبداع اللغوي. تُقام ورشة عمل في عمّان على مدى يومين، تتضمن جلسة نقاش ثنائية اللغة في اليوم الأول ومجموعات عمل أصغر في اليوم الثاني.",
+              "في اليوم الأول، يُرسل لفريق التفريغ تغذية صوتية مباشرة من ميكروفونات الجلسة، وقائمة بالمتحدثين بالاسم والصفة، ومسرد مختصر بمصطلحات البرنامج، قبل انعقاد الجلسة. وفي اليوم الثاني، تستخدم كل مجموعة عمل جهاز تسجيل خاصاً بها، ويذكر الميسّر أسماء الحضور في بداية كل تسجيل ليتمكن المفرّغ من التعرف على المتحدثين دون مخطط مقاعد.",
+              "يُسلَّم تفريغ اليومين بصيغة منقّحة مع طوابع زمنية، لأن الجهة المنظمة تنوي استخدام اقتباسات في تقرير ملخص لا دراسة أنماط الكلام. الاتفاق على هذا مسبقاً يعني وصول النصوص جاهزة للاستخدام مباشرة، دون حاجة لمراجعة ثانية لإعادة الصياغة أو تسمية المتحدثين."
+            ]
+          },
+          {
+            "heading": "المواد السرّية تحتاج المعاملة نفسها التي يحتاجها أي ملف حسّاس آخر",
+            "paragraphs": [
+              "كثيراً ما تتضمن المقابلات وجلسات النقاش وورش العمل الداخلية أسماء وآراء ومعلومات يتوقع المشاركون بقاءها ضمن نطاق المشروع. اتفق مع مزوّد الخدمة على طريقة تخزين التسجيلات والنصوص ومشاركتها، وحذفها بعد التسليم إن لزم الأمر، تماماً كما تفعل مع أي مستند سرّي آخر.",
+              "تقدّم شركة الإبداع اللغوي التفريغ النصي إلى جانب الترجمة الفورية والترجمة التحريرية وتقنيات المؤتمرات، بحيث يتولى الفريق نفسه الذي يعالج التسجيل إعداد المواد المكتوبة التالية له، ضمن نطاق عمل واحد متفق عليه بدل تسليمات منفصلة."
+            ]
+          }
+        ],
+        "checklistTitle": "قبل إرسال تسجيل للتفريغ النصي",
+        "checklist": [
+          "احرص على صوت نظيف: ميكروفون قريب أو تغذية مباشرة، وغرفة هادئة.",
+          "أرسل قائمة بالمتحدثين تتضمن الأسماء والصفات وملاحظات اللغة مسبقاً.",
+          "زوّد الفريق بمسرد مختصر بأسماء البرامج والاختصارات والمصطلحات التقنية.",
+          "حدّد الصيغة: حرفي أم منقّح، وما إذا كانت الطوابع الزمنية مطلوبة.",
+          "اتفق على طريقة تخزين التسجيلات والنصوص وحذفها إن لزم الأمر.",
+          "حدّد جهة اتصال واحدة يمكنها الإجابة عن أي سؤال حول المتحدثين أو المصطلحات."
+        ],
+        "faq": [
+          [
+            "هل يمكن إنتاج تفريغ نصي من ملف فيديو بدل الصوت؟",
+            "نعم. يُستخرج المسار الصوتي ويُفرَّغ بالطريقة نفسها؛ كما أن إرسال الفيديو الأصلي يتيح للمفرّغ التحقق من هوية المتحدث بصرياً إذا كان الصوت وحده غير واضح."
+          ],
+          [
+            "ماذا لو كان جزء من التسجيل بالعربية وجزء آخر بالإنجليزية؟",
+            "أخبرنا بذلك مسبقاً. التسجيل ثنائي اللغة أو الذي يتنقل بين لغتين يجب الإشارة إليه قبل بدء العمل، ليتمكن النص من توضيح تبدّل اللغة بدقة بدل افتراض لغة واحدة طوال النص."
+          ],
+          [
+            "كم يستغرق التفريغ النصي عادة؟",
+            "يعتمد ذلك على طول التسجيل وجودة الصوت وعدد المتحدثين والصيغة المطلوبة (الحرفي يستغرق وقتاً أطول للمراجعة من المنقّح). يُفضَّل تأكيد مدة التسليم مع مزوّد الخدمة بناءً على الملف الفعلي لا على قاعدة عامة."
+          ]
+        ],
+        "relatedHeading": "جهّز الصوت والموجز معاً",
+        "related": [
+          "transcription",
+          "simultaneous-interpretation",
+          "translation"
+        ],
+        "ctaLabel": "اسأل عن خدمة التفريغ النصي ↗",
+        "quoteService": "transcription"
+      }
     }
   ]
 }
