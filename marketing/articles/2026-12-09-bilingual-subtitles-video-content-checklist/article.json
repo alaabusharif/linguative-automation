@@ -1,0 +1,172 @@
+{
+  "slug": "bilingual-subtitles-video-content-checklist",
+  "status": "draft",
+  "en": {
+    "title": "What to Prepare Before Subtitling a Training or Event Video",
+    "description": "Get bilingual subtitles that read naturally and stay in sync: scripts, terminology, timing and review, explained before you send a video for subtitling.",
+    "summary": "A subtitle that is technically correct but reads awkwardly, or lags half a second behind the speaker, undermines the video it is meant to support. A short brief up front avoids both.",
+    "intro": "Subtitling is translation under a timing and space constraint: every line has to say the same thing as the speaker, fit the available characters, and appear and disappear in sync with the audio. Getting a clean result starts with what you send the subtitler, not with the subtitling itself.",
+    "eyebrow": "Subtitling",
+    "readingTime": "5 min read",
+    "sections": [
+      {
+        "heading": "A script or transcript beats subtitling from audio alone",
+        "paragraphs": [
+          "Working from a written script, or a transcript of the final edit, is faster and more accurate than a subtitler transcribing directly from audio while also translating. If a script exists, send the final version that matches the edited video, not an earlier draft — a line cut from the edit but left in the script creates a subtitle for dialogue that no longer exists.",
+          "If no script exists, a clean transcript of the final video (see our note on preparing recordings for transcription) gives the subtitler a verified starting point instead of two tasks — listening and translating — done at once under time pressure."
+        ]
+      },
+      {
+        "heading": "Decide which text appears on screen, and which doesn't",
+        "paragraphs": [
+          "Subtitles for spoken dialogue are usually expected. On-screen text — slide content, lower-third names and titles, a sign or document shown briefly — is a separate decision: translate it as a subtitle, translate it as a burned-in graphic, or leave it as-is. State this upfront rather than leaving it to be guessed per shot.",
+          "Decide too whether the subtitles are intended for a single target language or for bilingual viewing (for example Arabic audio with English subtitles, or the reverse) — the character-count and line-length limits per language are different, and that affects how tightly the translation needs to be compressed."
+        ]
+      },
+      {
+        "heading": "Give names, terms and acronyms the same brief an interpreter would get",
+        "paragraphs": [
+          "Programme names, speaker names, acronyms and technical terms appear on screen in subtitles the same way they would in a transcript — and a misspelling is far more visible in a subtitle than in a spoken interpretation. A short glossary with the approved spelling in each language removes this risk before work starts.",
+          "For a bilingual or donor-facing video, confirm whether a programme or organisation name has an official form in both languages; using the organisation's own approved translation avoids a correction after the video is already published."
+        ]
+      },
+      {
+        "heading": "Reading speed decides what a subtitle can actually say",
+        "paragraphs": [
+          "A subtitle has to be readable in the time it's on screen — roughly two to three seconds for a short line, longer for more text, but always a compromise between completeness and legibility. A literal, word-for-word translation often runs too long to read in the available time, especially moving between Arabic and English, which don't use the same number of words to say the same thing.",
+          "A subtitler condenses rather than cutting content arbitrarily: the goal is the same meaning in fewer words, not a shortened or incomplete version of what was said. This is a normal part of professional subtitling, not a quality compromise — flag it in advance so it isn't mistaken for an inaccurate translation when it's reviewed."
+        ]
+      },
+      {
+        "heading": "A worked example: a training video with on-screen slide text",
+        "paragraphs": [
+          "This is an illustrative planning scenario, not a Linguative project report. A five-minute training video has a presenter speaking Arabic over slides with short English captions.",
+          "The organiser specifies: dialogue is subtitled in English, the existing English slide captions are left as they are (not re-subtitled, since they're already in the target language), and a one-page glossary covers the training programme's name and three recurring technical terms. The subtitler works from the final edited video with its own exported transcript, not an earlier voice memo.",
+          "Because the brief fixed language direction, on-screen text handling and terminology before work started, the delivered subtitle file needs only a timing check against the final video, not a content rework."
+        ]
+      },
+      {
+        "heading": "Review the result against the video, not the text alone",
+        "paragraphs": [
+          "A subtitle file read on its own can look accurate and still feel wrong once it's running under the video — a translation that reads naturally on the page can lag behind a fast speaker, or a line can break awkwardly mid-sentence. Review the subtitled video itself before approving it, not just the translated text file.",
+          "Linguative delivers subtitling alongside translation, video production and event content, so the same team that reviews the translation can also confirm it reads correctly in the finished video — one review, not a handoff between separate providers."
+        ]
+      }
+    ],
+    "checklistTitle": "Before you send a video for subtitling",
+    "checklist": [
+      "Send the final script or a verified transcript matching the edited video, not an earlier draft.",
+      "Decide which on-screen text gets subtitled, translated as a graphic, or left as-is.",
+      "State the target language(s) and whether subtitles need to be bilingual.",
+      "Provide a short glossary of names, acronyms and approved terminology.",
+      "Expect condensed, not literal, subtitles where reading speed requires it.",
+      "Review the subtitled video itself, not the translated text alone, before approving."
+    ],
+    "faq": [
+      [
+        "Can subtitles be added if the video has already been edited and finalised?",
+        "Yes — this is the most common case. A subtitler works from the final edit and its exported audio or transcript; subtitling after editing is usually more accurate than subtitling a rough cut that still changes."
+      ],
+      [
+        "Do subtitles need to match the spoken words exactly?",
+        "No. They need to convey the same meaning within a readable time and character limit, which sometimes means condensing a longer spoken sentence into a shorter line without losing its meaning."
+      ],
+      [
+        "What file format are subtitles delivered in?",
+        "Commonly a separate subtitle file (such as SRT or VTT) that can be toggled on or off, or burned directly into the video. Confirm which your platform needs before the file is finalised."
+      ]
+    ],
+    "relatedHeading": "Prepare the script and the brief together",
+    "related": [
+      "translation",
+      "event-conference-management",
+      "transcription"
+    ],
+    "ctaLabel": "Ask about subtitling ↗",
+    "quoteService": "translation"
+  },
+  "ar": {
+    "title": "ما الذي تجهّزه قبل ترجمة فيديو تدريبي أو فعالية إلى لغة أخرى بالترجمة المرئية",
+    "description": "احصل على ترجمة مرئية ثنائية اللغة تُقرأ بشكل طبيعي وتبقى متزامنة: النص، المصطلحات، التوقيت والمراجعة، موضحة قبل إرسال الفيديو للترجمة.",
+    "summary": "ترجمة مرئية صحيحة من حيث المعنى لكنها تُقرأ بشكل غير طبيعي، أو تتأخر عن المتحدث جزءاً من الثانية، تُضعف الفيديو الذي من المفترض أن تخدمه. موجز مختصر مسبقاً يتجنب الأمرين معاً.",
+    "intro": "الترجمة المرئية هي ترجمة تحريرية مقيّدة بالتوقيت والمساحة: كل سطر يجب أن يحمل المعنى نفسه الذي يقوله المتحدث، ويتناسب مع عدد الأحرف المتاح، ويظهر ويختفي بتزامن مع الصوت. الحصول على نتيجة نظيفة يبدأ مما تُرسله لمزوّد الخدمة، لا من عملية الترجمة المرئية نفسها.",
+    "eyebrow": "الترجمة المرئية",
+    "readingTime": "٥ دقائق قراءة",
+    "sections": [
+      {
+        "heading": "نص مكتوب أو تفريغ نصي أفضل من الترجمة من الصوت مباشرة",
+        "paragraphs": [
+          "العمل من نص مكتوب، أو من تفريغ نصي للنسخة النهائية من الفيديو، أسرع وأدق من أن يقوم المترجم بتفريغ الصوت والترجمة في آنٍ واحد. إذا كان هناك نص مكتوب، أرسل النسخة النهائية المطابقة للفيديو بعد المونتاج، لا مسودة سابقة؛ فجملة حُذفت من المونتاج لكنها بقيت في النص تُنتج ترجمة لحوار لم يعد موجوداً.",
+          "وإذا لم يكن هناك نص مكتوب، فإن تفريغاً نصياً نظيفاً للنسخة النهائية من الفيديو (انظر مقالتنا عن تجهيز التسجيلات للتفريغ النصي) يمنح المترجم نقطة بداية موثوقة بدل القيام بمهمتين - الاستماع والترجمة - في آنٍ واحد وتحت ضغط الوقت."
+        ]
+      },
+      {
+        "heading": "حدّد أي نص يظهر على الشاشة، وأيّه لا يظهر",
+        "paragraphs": [
+          "الترجمة المرئية للحوار المنطوق متوقعة عادة. أما النص الظاهر على الشاشة - محتوى الشرائح، أسماء وألقاب تظهر أسفل الشاشة، لافتة أو مستند يظهر لثوانٍ - فهو قرار منفصل: تُترجم كترجمة مرئية، أو كرسم مدمج في الفيديو، أو تُترك كما هي. حدّد هذا مسبقاً بدل ترك الأمر للتخمين في كل لقطة.",
+          "حدّد أيضاً ما إذا كانت الترجمة المرئية موجهة للغة هدف واحدة أم للمشاهدة الثنائية اللغة (مثلاً صوت بالعربية وترجمة بالإنجليزية، أو العكس) - فحدود عدد الأحرف وطول السطر تختلف بين اللغتين، وهذا يؤثر على مدى اختصار الترجمة المطلوب."
+        ]
+      },
+      {
+        "heading": "زوّد الفريق بموجز للأسماء والمصطلحات والاختصارات كما تفعل مع المترجم الفوري",
+        "paragraphs": [
+          "أسماء البرامج، وأسماء المتحدثين، والاختصارات، والمصطلحات التقنية تظهر في الترجمة المرئية على الشاشة تماماً كما تظهر في التفريغ النصي - والخطأ الإملائي أكثر وضوحاً في الترجمة المرئية منه في الترجمة الفورية المنطوقة. مسرد مختصر بالتهجئة المعتمدة لكل لغة يزيل هذا الخطر قبل بدء العمل.",
+          "وفي الفيديو الثنائي اللغة أو الموجّه لجهة مانحة، تأكد مما إذا كان لاسم البرنامج أو المنظمة شكل رسمي معتمد باللغتين؛ فاستخدام الترجمة المعتمدة من المنظمة نفسها يتجنب الحاجة لتصحيح بعد نشر الفيديو."
+        ]
+      },
+      {
+        "heading": "سرعة القراءة تحدد ما يمكن أن يقوله السطر فعلياً",
+        "paragraphs": [
+          "يجب أن يكون السطر قابلاً للقراءة خلال المدة التي يظهر فيها على الشاشة - من ثانيتين إلى ثلاث للسطر القصير، وأطول للنص الأكثر، لكنها دائماً موازنة بين اكتمال المعنى وسهولة القراءة. الترجمة الحرفية الكلمة بالكلمة غالباً ما تكون أطول مما يمكن قراءته في الوقت المتاح، خصوصاً بين العربية والإنجليزية اللتين لا تستخدمان العدد نفسه من الكلمات لقول الشيء نفسه.",
+          "يقوم المترجم بتكثيف المعنى لا حذف المحتوى عشوائياً: الهدف هو المعنى نفسه بكلمات أقل، لا نسخة مختصرة أو ناقصة مما قيل. هذا جزء طبيعي من الترجمة المرئية الاحترافية، لا تنازل عن الجودة - وضّح هذا مسبقاً حتى لا يُفهم خطأً على أنه ترجمة غير دقيقة عند المراجعة."
+        ]
+      },
+      {
+        "heading": "مثال توضيحي: فيديو تدريبي يتضمن نصاً على الشرائح",
+        "paragraphs": [
+          "هذا سيناريو توضيحي للتخطيط، وليس تقريراً عن مشروع فعلي لشركة الإبداع اللغوي. فيديو تدريبي مدته خمس دقائق يتضمن متحدثاً يتكلم بالعربية فوق شرائح تحمل تعليقات قصيرة بالإنجليزية.",
+          "تحدد الجهة المنظمة: يُترجم الحوار مرئياً إلى الإنجليزية، وتبقى تعليقات الشرائح الإنجليزية كما هي (دون إعادة ترجمتها لأنها أصلاً باللغة الهدف)، ويُعدّ مسرد من صفحة واحدة يغطي اسم البرنامج التدريبي وثلاثة مصطلحات تقنية متكررة. يعمل المترجم من النسخة النهائية للفيديو بعد المونتاج مع تفريغها النصي المصدَّر، لا من مذكرة صوتية سابقة.",
+          "ولأن الموجز حدد اتجاه اللغة، وطريقة التعامل مع النص الظاهر على الشاشة، والمصطلحات قبل بدء العمل، فإن ملف الترجمة المرئية المُسلَّم احتاج فقط لمراجعة التوقيت مقابل الفيديو النهائي، لا إعادة صياغة المحتوى."
+        ]
+      },
+      {
+        "heading": "راجع النتيجة مقارنة بالفيديو، لا بالنص وحده",
+        "paragraphs": [
+          "ملف الترجمة المرئية قد يبدو دقيقاً عند قراءته منفرداً، لكنه قد يبدو غير مناسب عند تشغيله مع الفيديو - فترجمة تُقرأ بشكل طبيعي على الورق قد تتأخر عن متحدث سريع، أو قد ينقطع السطر في منتصف الجملة بشكل غير مريح. راجع الفيديو المترجم مرئياً نفسه قبل اعتماده، لا ملف النص المترجم وحده.",
+          "تقدّم شركة الإبداع اللغوي الترجمة المرئية إلى جانب الترجمة التحريرية وإنتاج الفيديو ومحتوى الفعاليات، بحيث يتولى الفريق نفسه الذي يراجع الترجمة التأكد من أنها تُقرأ بشكل صحيح في الفيديو النهائي - مراجعة واحدة، لا تسليم بين مزوّدين منفصلين."
+        ]
+      }
+    ],
+    "checklistTitle": "قبل إرسال فيديو للترجمة المرئية",
+    "checklist": [
+      "أرسل النص النهائي أو تفريغاً نصياً موثقاً مطابقاً للفيديو بعد المونتاج، لا مسودة سابقة.",
+      "حدّد أي نص ظاهر على الشاشة يُترجم مرئياً، أو كرسم، أو يُترك كما هو.",
+      "حدّد اللغة أو اللغات الهدف وما إذا كانت الترجمة المرئية ثنائية اللغة.",
+      "زوّد الفريق بمسرد مختصر بالأسماء والاختصارات والمصطلحات المعتمدة.",
+      "توقّع ترجمة مكثّفة لا حرفية حيثما تتطلب سرعة القراءة ذلك.",
+      "راجع الفيديو المترجم مرئياً نفسه، لا النص المترجم وحده، قبل الاعتماد."
+    ],
+    "faq": [
+      [
+        "هل يمكن إضافة الترجمة المرئية بعد الانتهاء من مونتاج الفيديو؟",
+        "نعم، وهذه هي الحالة الأكثر شيوعاً. يعمل المترجم من النسخة النهائية بعد المونتاج وصوتها أو تفريغها النصي المُصدَّر؛ والترجمة بعد المونتاج عادة أدق من ترجمة نسخة أولية ما زالت تتغير."
+      ],
+      [
+        "هل يجب أن تطابق الترجمة المرئية الكلمات المنطوقة حرفياً؟",
+        "لا. يجب أن تنقل المعنى نفسه ضمن وقت قراءة وعدد أحرف مناسبين، ما يعني أحياناً تكثيف جملة منطوقة طويلة في سطر أقصر دون فقدان معناها."
+      ],
+      [
+        "بأي صيغة ملف تُسلَّم الترجمة المرئية؟",
+        "عادة كملف ترجمة منفصل (مثل SRT أو VTT) يمكن تفعيله أو إيقافه، أو يُدمج مباشرة في الفيديو. تأكد من الصيغة التي تحتاجها منصتك قبل إنهاء الملف."
+      ]
+    ],
+    "relatedHeading": "جهّز النص والموجز معاً",
+    "related": [
+      "translation",
+      "event-conference-management",
+      "transcription"
+    ],
+    "ctaLabel": "اسأل عن خدمة الترجمة المرئية ↗",
+    "quoteService": "translation"
+  }
+}
