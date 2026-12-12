@@ -319,7 +319,7 @@ Subjects
 Explore Gentex Training Center's comprehensive Training Course Categories designed for professionals, executives, engineers, and managers across multiple industries. Our internationally delivered training courses cover management, engineering, finance, technology, leadership, and specialized professional skills. Each category includes expert-led professional training programs developed to enhance knowledge, strengthen competencies, and support career growth through globally recognized training courses and practical learning experiences.
 View All Categories
 Business & Management Excellence
-1072 Courses
+1073 Courses
 Finance, Compliance & Corporate Governance
 928 Courses
 Procurement, Contracts & Supply Chain
@@ -327,11 +327,11 @@ Procurement, Contracts & Supply Chain
 Project, Process & Performance Management
 405 Courses
 Technology, AI & Digital Innovation
-290 Courses
+446 Courses
 Engineering, Construction & Industrial Operations
 108 Courses
 Creative Industries, Marketing & Specialized Programs
-107 Courses
+106 Courses
 Partners in Learning
 Our Partners in Learning include leading companies and organizations that trust Gentex Training Center for high-quality training courses and professional development programs. Together, we deliver impactful training programs that support skills growth, leadership development, and organizational excellence.
 Cities
