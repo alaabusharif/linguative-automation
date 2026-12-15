@@ -1,18 +1,13 @@
-Skip navigation
 Jordan
 Jordan is one of the countries most affected by the Syria conflict, currently considered the second highest refugee hosting country per capita with 89 refugees per 1,000 inhabitants.
 SHIFT &#x2B; scroll to zoom
 © MapTiler
 © OpenStreetMap contributors
-+
-−
 ⌂
 Leaflet
-|
 © MapTiler
 © OpenStreetMap contributors
 Displacement Trends
-?
 FROM
 HERE
 TO
@@ -73,8 +68,6 @@ Jordan: As Azraq camp marks 10 years, long-term solutions remain elusive for Syr
 Jordan
 Site
 +1
-Load more
-Loading...
 Events
 DRC HEAT Jordan
 15 Mar 2027
@@ -121,8 +114,6 @@ Outcome based financing in Türkiye and Jordan
 Türkiye
 Innovation
 +1
-Load more
-Loading...
 Read more about ...
 Anticipatory action
 Climate
@@ -132,7 +123,6 @@ Occupied Palestinian territory
 Promoting self-reliance
 Safety and dignity
 Ukraine
-+
 Afghanistan
 Algeria
 Asia

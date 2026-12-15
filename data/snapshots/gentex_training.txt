@@ -478,10 +478,6 @@ Public Courses
 (12)
 View All Public Courses
 Meet peers worldwide, learn together, and grow through interactive, professionally led training sessions.
-Administration & Secretarial
-Advanced Office Administration Techniques
-Doha - Qatar
-13 - 17 Dec 2026
 Leadership & Management
 Advanced Diplomacy, Executive Protocol & Leadership
 Washington, DC - USA
@@ -506,13 +502,13 @@ Banking & Financial Services
 Credit Risk Management in Financial Institutions
 Istanbul - Turkey
 08 - 12 Aug 2027
-Governance, Risk & Compliance
-Strategic Corporate Governance
-London - UK
-09 - 13 Aug 2027
 Legal, Contracts, and Procurement
 Mastering Contracts Management – The Oxford MBA
 Kigali - Rwanda
+09 - 13 Aug 2027
+Governance, Risk & Compliance
+Strategic Corporate Governance
+London - UK
 09 - 13 Aug 2027
 Banking & Financial Services
 Credit Risk Management in Financial Institutions
@@ -526,6 +522,10 @@ Operations & Supply Chain Management
 Supply Chain Resilience and Risk Management
 London - UK
 27 - 01 Oct 2027
+Operations & Supply Chain Management
+Global Supply Chain Strategy & Risk Management
+Singapore - Singapore
+04 - 08 Oct 2027
 Discover Gentex Training Center's professional training courses delivered through International Training Courses, Online Training Programs, and In-House Training solutions. Our expert-led programs support organizations and professionals with flexible, globally recognized training courses designed for real-world skills development.
 International Training Courses
 Internationally recognized training programs designed to create measurable impact and support professional growth worldwide.
@@ -536,6 +536,10 @@ Enhance organizational capability through structured, customized in-house traini
 Articles
 View All Articles
 Explore expert articles, practical insights, industry trends, and professional development tips from Gentex Training Center to support continuous learning.
+15 Dec 2026
+GCC Mega-Projects: How Strong Project Controls Improve Cost, Schedule and Delivery Confidence
+Discover how integrated mega project controls improve cost management, schedule performance, risk oversight and delivery confidence across GCC infrastructure projects.
+Read more
 10 Dec 2026
 From AI Agent Pilots to Enterprise Value: Redesigning Operating Models, Work and Performance
 Discover how AI agents transform enterprise operating models, workforce strategies and performance measurement to deliver measurable business value.
@@ -543,10 +547,6 @@ Read more
 04 Dec 2026
 MCP Security for Enterprise AI: Managing Tool Access, Authorization and Data Exposure
 Discover MCP security risks, OAuth authorization, AI agent access controls and practical strategies to protect enterprise systems and sensitive data
-Read more
-30 Nov 2026
-AI Fraud Detection in Financial Institutions: A Practical Guide to Smarter, Faster Fraud Prevention
-Discover how AI fraud detection helps financial institutions identify suspicious transactions, reduce fraud risks and strengthen banking security.
 Read more
 Frequently Asked Questions
 What is Gentex Training Center?
