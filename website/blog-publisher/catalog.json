@@ -1467,6 +1467,298 @@
         "ctaLabel": "اسأل عن خدمة الترجمة المرئية ↗",
         "quoteService": "translation"
       }
+    },
+    {
+      "slug": "what-is-commercial-translation",
+      "status": "approved",
+      "en": {
+        "title": "What Is Commercial Translation, and When Do You Need It?",
+        "description": "Commercial translation covers contracts, marketing copy, policies and correspondence — not the same job as certified or literary translation. What to check before you commission it.",
+        "summary": "Commercial translation is business content translated to be read and acted on by another business — contracts, proposals, policies, marketing copy. The brief, the terminology, and the review step matter more than the per-word rate.",
+        "intro": "Commercial translation is any business document or content translated for a commercial audience — contracts, proposals, marketing material, internal policies, correspondence. It differs from certified/legal translation (which carries an official attestation for authorities) and from literary translation (which prioritises style over consistency). Brief it like a business deliverable, not a word count.",
+        "eyebrow": "Translation services",
+        "readingTime": "5 min read",
+        "sections": [
+          {
+            "heading": "Commercial translation, defined",
+            "paragraphs": [
+              "Commercial translation covers the documents and content a business produces to operate and sell: contracts and agreements, proposals and tenders, marketing and website copy, internal policies and procedures, correspondence with partners or regulators, and reports intended for a business audience.",
+              "It's a different job from certified translation, which carries a translator's or notary's attestation for use with a government body, court or embassy — the content may be identical, but the delivery and liability are not. It's also different from literary or creative translation, where the priority is tone and style over strict terminology consistency. Commercial translation sits in between: it must read naturally, but it also has to be accurate, consistent and defensible if a dispute ever arises over what a contract clause actually says."
+            ],
+            "bullets": [
+              "Contracts, agreements, tenders and proposals",
+              "Marketing copy, websites and product material",
+              "Internal policies, procedures and training content",
+              "Business correspondence and reports"
+            ]
+          },
+          {
+            "heading": "What changes when the content is commercial",
+            "paragraphs": [
+              "A commercial document is usually read by more than one stakeholder — a legal team, a counterpart organisation, a regulator — and each will read it differently. A contract translation has to preserve the exact meaning of obligations and conditions, not just the general sense. Marketing copy has to keep the brand's voice and intent, not translate idioms literally.",
+              "Terminology also has to stay consistent across every document a business produces, not just within one file. The same product name, clause, or technical term should read the same way in a proposal, a contract and a website page. That consistency is what a glossary and a defined review step are actually for — not a formality, but the difference between a translation that holds up and one that creates ambiguity later."
+            ]
+          },
+          {
+            "heading": "What to check before you commission it",
+            "paragraphs": [
+              "Ask who will actually translate and who will review it — a second set of eyes on commercial content, especially contracts, catches errors a single translator can miss. Ask whether the provider builds or maintains a terminology glossary for recurring clients, so your organisation's terms stay consistent over time rather than reinvented each time.",
+              "Ask how confidential material is handled — contracts and proposals are rarely material you want sitting in an unsecured inbox or a general-purpose translation tool. And ask about turnaround realistically: a rushed commercial translation, particularly a contract, is a false economy if it has to be re-checked or re-issued later."
+            ]
+          }
+        ],
+        "checklistTitle": "Before you send a commercial document for translation",
+        "checklist": [
+          "Identify the exact use: internal reference, external/partner-facing, or something that will be signed or relied on.",
+          "Flag any terms, names or clause language that must stay consistent with previous documents.",
+          "Confirm whether a second reviewer checks the translation, not just the original translator.",
+          "Agree how the file is shared and handled if it contains confidential or commercially sensitive material.",
+          "Set a realistic turnaround — note where accuracy matters more than speed.",
+          "Clarify whether this also needs a certified/attested version for any authority, separate from the commercial one."
+        ],
+        "faq": [
+          [
+            "Is commercial translation the same as certified translation?",
+            "No. Certified translation carries an official attestation for use with a government body, court or embassy. Commercial translation is for business use — a contract, a proposal, a website — and doesn't require that attestation unless a specific authority asks for it."
+          ],
+          [
+            "Can machine translation replace commercial translation?",
+            "Machine translation can be a useful first pass for low-stakes, high-volume content, but commercial documents — contracts especially — carry real consequences if a clause is translated ambiguously. Human review and a maintained terminology glossary are what keep business-critical translation defensible."
+          ],
+          [
+            "How is pricing typically determined?",
+            "Pricing depends on volume, subject complexity, turnaround and whether a second reviewer is included — not a flat per-word rate. Ask for a quote based on the actual document, not a generic estimate."
+          ]
+        ],
+        "relatedHeading": "Related services",
+        "related": [
+          "translation",
+          "transcription",
+          "event-conference-management"
+        ],
+        "ctaLabel": "Request a translation quotation ↗",
+        "quoteService": "translation"
+      },
+      "ar": {
+        "title": "ما هي الترجمة التجارية، ومتى تحتاج إليها؟",
+        "description": "الترجمة التجارية تشمل العقود والمحتوى التسويقي والسياسات والمراسلات - وهي مختلفة عن الترجمة المعتمدة أو الأدبية. ما الذي يجب التحقق منه قبل تكليف أحد بها.",
+        "summary": "الترجمة التجارية هي محتوى أعمال يُترجم ليُقرأ ويُعتمد عليه من جهة أعمال أخرى: عقود، عروض، سياسات، محتوى تسويقي. ما يهم فعلاً هو طبيعة التكليف والمصطلحات وخطوة المراجعة، وليس سعر الكلمة وحده.",
+        "intro": "الترجمة التجارية هي أي وثيقة أو محتوى أعمال يُترجم لجمهور تجاري: عقود، عروض وملفات مناقصات، محتوى تسويقي وموقع إلكتروني، سياسات وإجراءات داخلية، مراسلات مع شركاء أو جهات رقابية. وهي تختلف عن الترجمة المعتمدة (الموثّقة رسمياً لجهة حكومية أو قضائية) وعن الترجمة الأدبية. تعامل معها كمخرج عمل حقيقي، لا كعدّ كلمات فقط.",
+        "eyebrow": "خدمات الترجمة",
+        "readingTime": "٥ دقائق قراءة",
+        "sections": [
+          {
+            "heading": "تعريف الترجمة التجارية",
+            "paragraphs": [
+              "تشمل الترجمة التجارية الوثائق والمحتوى الذي تنتجه الشركات لتسيير أعمالها والبيع: العقود والاتفاقيات، العروض وملفات المناقصات، المحتوى التسويقي ومواقع الويب، السياسات والإجراءات الداخلية، المراسلات والتقارير الموجهة لجمهور تجاري.",
+              "وهي مهمة مختلفة عن الترجمة المعتمدة (Certified)، التي تحمل تصديقاً رسمياً من المترجم أو كاتب العدل لاستخدامها لدى جهة حكومية أو محكمة أو سفارة - فالمحتوى قد يكون نفسه، لكن طريقة التسليم والمسؤولية القانونية مختلفة تماماً. كما أنها تختلف عن الترجمة الأدبية أو الإبداعية، حيث تكون الأولوية للأسلوب على حساب التناسق المصطلحي الصارم. الترجمة التجارية تقف في المنتصف: يجب أن تُقرأ بطلاقة، لكنها أيضاً يجب أن تكون دقيقة ومتسقة وقابلة للدفاع عنها إذا ثار خلاف حول ما يعنيه بند في عقد ما بالفعل."
+            ],
+            "bullets": [
+              "العقود والاتفاقيات وملفات المناقصات والعروض",
+              "المحتوى التسويقي والمواقع الإلكترونية ومواد المنتجات",
+              "السياسات والإجراءات الداخلية والمحتوى التدريبي",
+              "المراسلات والتقارير التجارية"
+            ]
+          },
+          {
+            "heading": "ما الذي يتغير عندما يكون المحتوى تجارياً",
+            "paragraphs": [
+              "عادة ما تُقرأ الوثيقة التجارية من أكثر من جهة - فريق قانوني، منظمة شريكة، جهة رقابية - وكل جهة تقرأها بمنظور مختلف. ترجمة العقد يجب أن تحافظ على المعنى الدقيق للالتزامات والشروط، لا المعنى العام فقط. أما المحتوى التسويقي فيجب أن يحافظ على صوت العلامة التجارية ونيّتها، لا أن تُترجم تعابيره حرفياً.",
+              "كذلك يجب أن تبقى المصطلحات متسقة عبر كل وثيقة تُنتجها الشركة، وليس فقط داخل ملف واحد. اسم المنتج أو البند أو المصطلح التقني نفسه يجب أن يظهر بالصيغة ذاتها في العرض والعقد وصفحة الموقع. هذا الاتساق هو الغرض الحقيقي من وجود مسرد مصطلحات وخطوة مراجعة محددة - وليس إجراءً شكلياً، بل الفارق بين ترجمة تصمد وأخرى تخلق التباساً لاحقاً."
+            ]
+          },
+          {
+            "heading": "ما الذي يجب التحقق منه قبل التكليف",
+            "paragraphs": [
+              "اسأل من سيتولى الترجمة فعلياً ومن سيراجعها - فوجود عين ثانية تراجع المحتوى التجاري، خاصة العقود، يكشف أخطاء قد يغفلها مترجم واحد. واسأل عمّا إذا كان مزود الخدمة يبني أو يحافظ على مسرد مصطلحات للعملاء المتكررين، بحيث تبقى مصطلحات مؤسستك متسقة مع الوقت بدلاً من إعادة اختراعها كل مرة.",
+              "اسأل أيضاً عن كيفية التعامل مع المواد السرية - فالعقود والعروض نادراً ما تكون من النوع الذي تريده في بريد إلكتروني غير آمن أو أداة ترجمة عامة. واسأل بواقعية عن مدة التسليم: الترجمة التجارية المستعجلة، خاصة للعقود، قد تكون توفيراً وهمياً إذا اضطررت لإعادة مراجعتها أو إصدارها لاحقاً."
+            ]
+          }
+        ],
+        "checklistTitle": "قبل إرسال وثيقة تجارية للترجمة",
+        "checklist": [
+          "حدد الاستخدام الدقيق: مرجع داخلي، موجه لجهة خارجية/شريك، أو وثيقة سيتم توقيعها أو الاعتماد عليها.",
+          "حدد أي مصطلحات أو أسماء أو صياغات بنود يجب أن تبقى متسقة مع وثائق سابقة.",
+          "تأكد من وجود مراجع ثانٍ يدقق الترجمة، لا المترجم الأصلي وحده.",
+          "اتفق على طريقة مشاركة الملف والتعامل معه إذا كان يحتوي مواد سرية أو حساسة تجارياً.",
+          "حدد مدة تسليم واقعية - ووضّح أين تكون الدقة أهم من السرعة.",
+          "وضّح إن كانت هناك حاجة أيضاً لنسخة معتمدة/موثقة لأي جهة رسمية، منفصلة عن النسخة التجارية."
+        ],
+        "faq": [
+          [
+            "هل الترجمة التجارية هي نفسها الترجمة المعتمدة؟",
+            "لا. الترجمة المعتمدة تحمل تصديقاً رسمياً لاستخدامها لدى جهة حكومية أو محكمة أو سفارة. أما الترجمة التجارية فهي لاستخدام الأعمال - عقد، عرض، موقع إلكتروني - ولا تتطلب ذلك التصديق إلا إذا طلبته جهة رسمية محددة."
+          ],
+          [
+            "هل يمكن للترجمة الآلية أن تحل محل الترجمة التجارية؟",
+            "يمكن للترجمة الآلية أن تكون مسودة أولى مفيدة للمحتوى منخفض المخاطر وعالي الحجم، لكن الوثائق التجارية - خاصة العقود - لها عواقب حقيقية إذا تُرجم بند بشكل ملتبس. المراجعة البشرية ومسرد المصطلحات المحدَّث هما ما يحافظان على أن تبقى الترجمة الحساسة للأعمال قابلة للدفاع عنها."
+          ],
+          [
+            "كيف يُحدَّد السعر عادة؟",
+            "يعتمد السعر على الحجم وتعقيد الموضوع ومدة التسليم وما إذا كانت هناك مراجعة ثانية مشمولة - وليس سعراً ثابتاً لكل كلمة. اطلب عرض سعر بناءً على الوثيقة الفعلية، لا تقديراً عاماً."
+          ]
+        ],
+        "relatedHeading": "خدمات ذات صلة",
+        "related": [
+          "translation",
+          "transcription",
+          "event-conference-management"
+        ],
+        "ctaLabel": "اطلب عرض سعر للترجمة ↗",
+        "quoteService": "translation"
+      },
+      "approval": {
+        "by": "Ala",
+        "record": "https://github.com/alaabusharif/linguative-automation/pull/189",
+        "content_sha256": "4a0f8c537836f2a34d4d01b301c04e0925752db4bdaee6368fcce240d53d389b"
+      }
+    },
+    {
+      "slug": "what-multilingual-event-production-involves",
+      "status": "approved",
+      "en": {
+        "title": "What Does Multilingual Event Production Actually Involve?",
+        "description": "Multilingual event production is more than hiring interpreters — it's coordinating language, AV and on-site technical delivery as one plan. What the moving parts are and what to ask a provider.",
+        "summary": "Multilingual event production means every language-facing and technical element of an event — interpretation, AV, signage, materials — is planned and run as one coordinated whole, not booked piecemeal from separate vendors.",
+        "intro": "Multilingual event production covers every part of an event that touches more than one language: interpretation, conference AV and sound, bilingual signage and screen content, translated materials, and the technical team running all of it on the day. Treating these as one coordinated plan — not separate bookings — is what keeps a multilingual event from breaking down at the seams.",
+        "eyebrow": "Event production",
+        "readingTime": "6 min read",
+        "sections": [
+          {
+            "heading": "More than translation on the day",
+            "paragraphs": [
+              "It's easy to reduce \"multilingual event\" to \"book interpreters.\" In practice, a multilingual conference, workshop or delegation visit has language touchpoints before, during and after the event — not just the spoken word in the room.",
+              "Before the event: agendas, invitations, speaker briefs and any printed or digital material need translation and consistent terminology. During the event: interpretation, the AV system that delivers it, bilingual signage and screen content, and a technical team keeping it all running. After the event: recap reports, follow-up correspondence and any recordings or transcripts, often needed in more than one language too."
+            ]
+          },
+          {
+            "heading": "The moving parts, listed",
+            "paragraphs": [
+              "Each of these can be sourced separately, but each also depends on the others working correctly — a technically perfect interpretation booth is wasted if a bilingual screen graphic is wrong, and translated signage means little if the on-site technical team isn't briefed on what it says."
+            ],
+            "bullets": [
+              "Interpretation (simultaneous or consecutive) and the booth/console/receiver equipment behind it",
+              "Sound system, microphones and the AV setup for the room itself",
+              "Bilingual or multilingual signage, screen content and presentation materials",
+              "Hybrid/virtual participation, where language needs to route through the platform correctly",
+              "A technical team present for the full event, not just setup and teardown",
+              "Translated collateral: agendas, name badges, printed programmes, follow-up reports"
+            ]
+          },
+          {
+            "heading": "Why coordination matters more than any single piece",
+            "paragraphs": [
+              "The failure mode in multilingual events is rarely one vendor doing their job badly — it's usually a handoff between vendors that nobody owned. The interpretation team doesn't know the signage changed overnight. The AV technician wasn't told a video clip needed its own audio channel. The translated programme used a different spelling of a speaker's name than the badge did.",
+              "A single accountable provider for the language and technical side doesn't eliminate every risk, but it does mean there's one team with visibility across all of it, and one point of contact when something changes at the last minute — which, in event production, it reliably does."
+            ]
+          }
+        ],
+        "checklistTitle": "What to ask a potential provider",
+        "checklist": [
+          "Does one team cover both the language side (interpretation, translation) and the technical side (AV, booths, sound), or will you be coordinating separate vendors yourself?",
+          "Who is the single point of contact on the day if something changes — a room swap, a new speaker, a last-minute video?",
+          "How are terminology and names kept consistent across signage, printed material and spoken interpretation?",
+          "Is there a technical team present for the full event, not only setup?",
+          "How is hybrid/virtual language support tested before the event, not assumed to work?",
+          "What's included for post-event material — recap reports, recordings, transcripts — in which languages?"
+        ],
+        "faq": [
+          [
+            "Is multilingual event production the same as hiring interpreters?",
+            "No — interpretation is one part of it. Multilingual event production also covers the AV/technical delivery of that interpretation, bilingual signage and materials, and coordination across all of it, before and after the event as well as during it."
+          ],
+          [
+            "Do we need one vendor, or can we combine several ourselves?",
+            "You can combine several vendors, and many organisers do. The trade-off is that someone has to own the handoffs between them — terminology consistency, technical compatibility, and who's accountable if something breaks on the day. One provider for the full scope removes that coordination burden from the organiser."
+          ],
+          [
+            "What early decisions affect cost the most?",
+            "Attendee count and number of languages (which affects equipment and interpreter headcount), whether the event is hybrid, and how much printed/translated material is needed — decide these as early as possible rather than scaling up a booking last minute."
+          ]
+        ],
+        "relatedHeading": "Related services",
+        "related": [
+          "event-conference-management",
+          "conference-technology-av",
+          "simultaneous-interpretation"
+        ],
+        "ctaLabel": "Discuss your event brief ↗",
+        "quoteService": "event-conference-management"
+      },
+      "ar": {
+        "title": "ما الذي تتضمنه فعلياً إدارة الفعاليات متعددة اللغات؟",
+        "description": "إدارة الفعاليات متعددة اللغات أكثر من مجرد تعيين مترجمين فوريين - إنها تنسيق اللغة والمعدات السمعية والبصرية والتنفيذ التقني الميداني كخطة واحدة. ما هي العناصر المتحركة وما الذي يجب سؤال مزود الخدمة عنه.",
+        "summary": "إدارة الفعاليات متعددة اللغات تعني أن كل عنصر لغوي وتقني في الفعالية - الترجمة الفورية، المعدات السمعية والبصرية، اللافتات، المواد - يُخطَّط له ويُنفَّذ كخطة واحدة منسقة، لا كحجوزات منفصلة من مزودين مختلفين.",
+        "intro": "إدارة الفعاليات متعددة اللغات تشمل كل جزء من الفعالية يتعلق بأكثر من لغة: الترجمة الفورية، الصوت والمعدات السمعية والبصرية للمؤتمرات، اللافتات ومحتوى الشاشات ثنائي اللغة، المواد المترجمة، والفريق الفني الذي يدير كل ذلك في يوم الفعالية. التعامل مع هذه العناصر كخطة واحدة منسقة - لا كحجوزات منفصلة - هو ما يمنع الفعالية متعددة اللغات من التفكك عند أول خلل.",
+        "eyebrow": "إدارة الفعاليات",
+        "readingTime": "٦ دقائق قراءة",
+        "sections": [
+          {
+            "heading": "أكثر من مجرد ترجمة في يوم الفعالية",
+            "paragraphs": [
+              "من السهل اختزال \"الفعالية متعددة اللغات\" في \"تعيين مترجمين فوريين\". لكن عملياً، المؤتمر أو ورشة العمل أو زيارة الوفد متعدد اللغات له نقاط تماس لغوية قبل الفعالية وأثناءها وبعدها - وليس فقط الكلام المنطوق داخل القاعة.",
+              "قبل الفعالية: جداول الأعمال والدعوات وملخصات المتحدثين وأي مادة مطبوعة أو رقمية تحتاج ترجمة ومصطلحات متسقة. أثناء الفعالية: الترجمة الفورية، ونظام الصوت والصورة الذي ينقلها، واللافتات ومحتوى الشاشات ثنائي اللغة، وفريق فني يبقي كل ذلك يعمل. بعد الفعالية: تقارير تلخيصية ومراسلات متابعة وأي تسجيلات أو نصوص مكتوبة، غالباً ما تكون مطلوبة بأكثر من لغة أيضاً."
+            ]
+          },
+          {
+            "heading": "العناصر المتحركة، بالتفصيل",
+            "paragraphs": [
+              "يمكن توفير كل عنصر من هذه العناصر بشكل منفصل، لكن كل عنصر يعتمد أيضاً على عمل العناصر الأخرى بشكل صحيح - فكابينة ترجمة فورية متقنة تقنياً لا فائدة منها إذا كان الرسم البياني على الشاشة ثنائية اللغة خاطئاً، واللافتات المترجمة لا تعني الكثير إذا لم يُطلع الفريق الفني الميداني على محتواها."
+            ],
+            "bullets": [
+              "الترجمة الفورية أو التتابعية، والمعدات خلفها (كابينة، وحدة تحكم، مستقبلات)",
+              "نظام الصوت والميكروفونات وإعداد الصوت والصورة للقاعة نفسها",
+              "اللافتات ومحتوى الشاشات والمواد التقديمية ثنائية أو متعددة اللغات",
+              "المشاركة الهجينة/الافتراضية، حيث يجب توجيه اللغة عبر المنصة بشكل صحيح",
+              "فريق فني حاضر طوال الفعالية، وليس فقط أثناء التجهيز والتفكيك",
+              "المواد المترجمة: جداول الأعمال، بطاقات الأسماء، البرامج المطبوعة، تقارير المتابعة"
+            ]
+          },
+          {
+            "heading": "لماذا يهم التنسيق أكثر من أي عنصر منفرد",
+            "paragraphs": [
+              "نمط الفشل في الفعاليات متعددة اللغات نادراً ما يكون مزوداً واحداً يؤدي عمله بشكل سيئ - بل عادة ما يكون تسليماً بين المزودين لم يتحمل أحد مسؤوليته. فريق الترجمة لا يعلم أن اللافتات تغيرت بين عشية وضحاها. فني الصوت والصورة لم يُخبَر أن مقطع فيديو يحتاج قناة صوت خاصة به. البرنامج المترجم استخدم تهجئة مختلفة لاسم أحد المتحدثين عن تلك الموجودة على بطاقته.",
+              "وجود مزود واحد مسؤول عن الجانب اللغوي والتقني معاً لا يُلغي كل المخاطر، لكنه يعني وجود فريق واحد لديه رؤية شاملة على كل شيء، ونقطة اتصال واحدة عند حدوث تغيير في اللحظة الأخيرة - وهو أمر يحدث بانتظام في إدارة الفعاليات."
+            ]
+          }
+        ],
+        "checklistTitle": "ما الذي يجب سؤال مزود الخدمة المحتمل عنه",
+        "checklist": [
+          "هل يغطي فريق واحد الجانب اللغوي (الترجمة الفورية والتحريرية) والجانب التقني (الصوت والصورة، الكبائن، الصوت) معاً، أم ستُنسّق مزودين منفصلين بنفسك؟",
+          "من هو نقطة الاتصال الواحدة في يوم الفعالية عند حدوث تغيير - تبديل قاعة، متحدث جديد، فيديو في اللحظة الأخيرة؟",
+          "كيف تبقى المصطلحات والأسماء متسقة عبر اللافتات والمواد المطبوعة والترجمة الفورية؟",
+          "هل هناك فريق فني حاضر طوال الفعالية، وليس فقط أثناء التجهيز؟",
+          "كيف يُختبر دعم اللغة للحضور الهجين/الافتراضي قبل الفعالية، بدلاً من افتراض أنه سيعمل؟",
+          "ما الذي يشمله ما بعد الفعالية من مواد - تقارير تلخيصية، تسجيلات، نصوص مكتوبة - وبأي لغات؟"
+        ],
+        "faq": [
+          [
+            "هل إدارة الفعاليات متعددة اللغات هي نفسها تعيين مترجمين فوريين؟",
+            "لا - الترجمة الفورية جزء واحد منها فقط. إدارة الفعاليات متعددة اللغات تشمل أيضاً التنفيذ التقني (الصوت والصورة) لتلك الترجمة، واللافتات والمواد ثنائية اللغة، والتنسيق بين كل ذلك، قبل الفعالية وبعدها وليس فقط أثناءها."
+          ],
+          [
+            "هل نحتاج مزوداً واحداً، أم يمكننا الجمع بين عدة مزودين بأنفسنا؟",
+            "يمكن الجمع بين عدة مزودين، وكثير من المنظمين يفعلون ذلك. لكن الثمن هو أن شخصاً ما يجب أن يتحمل مسؤولية التسليم بينهم - اتساق المصطلحات، التوافق التقني، ومن المسؤول إذا حدث خلل في يوم الفعالية. مزود واحد للنطاق الكامل يرفع هذا العبء التنسيقي عن المنظم."
+          ],
+          [
+            "ما القرارات المبكرة التي تؤثر على التكلفة أكثر من غيرها؟",
+            "عدد الحضور وعدد اللغات (يؤثر على المعدات وعدد المترجمين)، وما إذا كانت الفعالية هجينة، وحجم المواد المطبوعة/المترجمة المطلوبة - قرر هذه العناصر بأبكر وقت ممكن بدلاً من توسيع الحجز في اللحظة الأخيرة."
+          ]
+        ],
+        "relatedHeading": "خدمات ذات صلة",
+        "related": [
+          "event-conference-management",
+          "conference-technology-av",
+          "simultaneous-interpretation"
+        ],
+        "ctaLabel": "ناقش ملخص فعاليتك ↗",
+        "quoteService": "event-conference-management"
+      },
+      "approval": {
+        "by": "Ala",
+        "record": "https://github.com/alaabusharif/linguative-automation/pull/189",
+        "content_sha256": "c811be2afd5894af7ab15c08df320f5e7f846f3bfc0b34f120d7476d8ae53e5b"
+      }
     }
   ]
 }
