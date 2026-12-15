@@ -1,6 +1,6 @@
 {
   "slug": "what-multilingual-event-production-involves",
-  "status": "draft",
+  "status": "approved",
   "en": {
     "title": "What Does Multilingual Event Production Actually Involve?",
     "description": "Multilingual event production is more than hiring interpreters — it's coordinating language, AV and on-site technical delivery as one plan. What the moving parts are and what to ask a provider.",
@@ -138,5 +138,10 @@
     ],
     "ctaLabel": "ناقش ملخص فعاليتك ↗",
     "quoteService": "event-conference-management"
+  },
+  "approval": {
+    "by": "Ala",
+    "record": "https://github.com/alaabusharif/linguative-automation/pull/189",
+    "content_sha256": "c811be2afd5894af7ab15c08df320f5e7f846f3bfc0b34f120d7476d8ae53e5b"
   }
 }

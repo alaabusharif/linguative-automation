@@ -10,4 +10,4 @@ No dated SEO/AEO evidence pass beyond the SEO thread's own Dec 15 report was re-
 
 ## Status
 
-`status: "draft"` in `website/blog-publisher/catalog.json` — needs Ala's review and explicit approval before merge/publish. Per CLAUDE.md working rules, nothing is published without his approval; setting status to "approved" is his call.
+APPROVED (Ala, 2026-12-15, "Go ahead and publish" — after reviewing the Google Doc draft shared by link). `status: "approved"` in `website/blog-publisher/catalog.json`, approval record `{"by":"Ala","record":"https://github.com/alaabusharif/linguative-automation/pull/189","content_sha256":"4a0f8c537836f2a34d4d01b301c04e0925752db4bdaee6368fcce240d53d389b"}`. Validated against `publisher.py`'s own `validate()` and the test suite before committing.

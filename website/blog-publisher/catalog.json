@@ -1470,7 +1470,7 @@
     },
     {
       "slug": "what-is-commercial-translation",
-      "status": "draft",
+      "status": "approved",
       "en": {
         "title": "What Is Commercial Translation, and When Do You Need It?",
         "description": "Commercial translation covers contracts, marketing copy, policies and correspondence — not the same job as certified or literary translation. What to check before you commission it.",
@@ -1606,11 +1606,16 @@
         ],
         "ctaLabel": "اطلب عرض سعر للترجمة ↗",
         "quoteService": "translation"
+      },
+      "approval": {
+        "by": "Ala",
+        "record": "https://github.com/alaabusharif/linguative-automation/pull/189",
+        "content_sha256": "4a0f8c537836f2a34d4d01b301c04e0925752db4bdaee6368fcce240d53d389b"
       }
     },
     {
       "slug": "what-multilingual-event-production-involves",
-      "status": "draft",
+      "status": "approved",
       "en": {
         "title": "What Does Multilingual Event Production Actually Involve?",
         "description": "Multilingual event production is more than hiring interpreters — it's coordinating language, AV and on-site technical delivery as one plan. What the moving parts are and what to ask a provider.",
@@ -1748,6 +1753,11 @@
         ],
         "ctaLabel": "ناقش ملخص فعاليتك ↗",
         "quoteService": "event-conference-management"
+      },
+      "approval": {
+        "by": "Ala",
+        "record": "https://github.com/alaabusharif/linguative-automation/pull/189",
+        "content_sha256": "c811be2afd5894af7ab15c08df320f5e7f846f3bfc0b34f120d7476d8ae53e5b"
       }
     }
   ]

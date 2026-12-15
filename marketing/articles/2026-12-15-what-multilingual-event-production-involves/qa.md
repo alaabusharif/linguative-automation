@@ -10,4 +10,4 @@ Checked pillar/topic overlap against the 7 prior live/draft articles: closest ex
 
 ## Status
 
-`status: "draft"` in `website/blog-publisher/catalog.json` — needs Ala's review and explicit approval before merge/publish. Per CLAUDE.md working rules, nothing is published without his approval; setting status to "approved" is his call.
+APPROVED (Ala, 2026-12-15, "Go ahead and publish" — after reviewing the Google Doc draft shared by link). `status: "approved"` in `website/blog-publisher/catalog.json`, approval record `{"by":"Ala","record":"https://github.com/alaabusharif/linguative-automation/pull/189","content_sha256":"c811be2afd5894af7ab15c08df320f5e7f846f3bfc0b34f120d7476d8ae53e5b"}`. Validated against `publisher.py`'s own `validate()` and the test suite before committing.
