@@ -64,3 +64,16 @@ REPO PRIVACY: this repo is public. Entries here never name a client, contact, or
 - **HubSpot deal 521589866696** (the AI-forum event, logged 2026-11-07/14) — still stuck at "Proposal Drafted" despite being delivered and twice thanked for; flagged again as a CRM data-quality issue.
 - The three other deals flagged since 2026-10-15 (International Trade Centre, SAFU/Croatia, Diakonie Katastrophenhilfe) are unchanged — still flagged for Ala to verify.
 - No case studies drafted this week — no client newly added to the approved-to-name-publicly list.
+
+## 2026-12-12
+
+- No new HubSpot deals moved to "Closed Won" this window; the six previously flagged deals (International Trade Centre, SAFU/Croatia, Diakonie Katastrophenhilfe, AI-forum deal, the development-program client, the government sealed-bid tender) are all unchanged.
+- No new completion/thank-you signals found in Gmail this window (an international federation's multi-day workshop surfaced in Gmail this week, but correspondence showed it was still being negotiated, not yet delivered). No drafts, no case studies this week.
+
+## 2026-12-19
+
+- **An international federation's multi-day workshop** (Crowne Plaza Dead Sea, delivered 14-15 December, remote-interpreter setup) — no matching HubSpot deal found for this specific engagement; flagged so it can be tracked going forward. Ala sent his own thank-you and invoice directly to the client the same day the job completed, but without a Google-review ask. Drafted a short Google-review-ask-only follow-up (Gmail draft, not sent, threaded onto that same exchange).
+- **HubSpot deal 521593156804** (a government-agency workshop, delivered 11-12 November) — invoice and thank-you already sent by Ala himself right after delivery, no complaint signals, but the deal is still sitting at "Proposal Drafted" despite being delivered and thanked for — flagged again as a CRM data-quality issue. Drafted a short Google-review-ask-only follow-up (Gmail draft, not sent, threaded onto that same exchange), since the thank-you had already gone out without one.
+- **HubSpot deal 547537157334** (the government agency's sealed-bid tender for a separate, larger launch event) — still marked "Closed Won" but still no Gmail correspondence confirming the award or the event's outcome since the submission deadline; re-flagged for Ala to verify.
+- The three other long-standing flagged deals (International Trade Centre, SAFU/Croatia, Diakonie Katastrophenhilfe) are unchanged — still flagged for Ala to verify.
+- No case studies drafted this week — no client newly added to the approved-to-name-publicly list.
