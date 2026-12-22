@@ -536,6 +536,10 @@ Enhance organizational capability through structured, customized in-house traini
 Articles
 View All Articles
 Explore expert articles, practical insights, industry trends, and professional development tips from Gentex Training Center to support continuous learning.
+21 Dec 2026
+DFSA Operational Resilience Framework: A Practical Implementation Guide for DIFC Financial Firms
+Explore the DFSA operational resilience framework, its key requirements, implementation steps and compliance priorities for DIFC financial firms with Gentex Training Center.
+Read more
 15 Dec 2026
 GCC Mega-Projects: How Strong Project Controls Improve Cost, Schedule and Delivery Confidence
 Discover how integrated mega project controls improve cost management, schedule performance, risk oversight and delivery confidence across GCC infrastructure projects.
@@ -543,10 +547,6 @@ Read more
 10 Dec 2026
 From AI Agent Pilots to Enterprise Value: Redesigning Operating Models, Work and Performance
 Discover how AI agents transform enterprise operating models, workforce strategies and performance measurement to deliver measurable business value.
-Read more
-04 Dec 2026
-MCP Security for Enterprise AI: Managing Tool Access, Authorization and Data Exposure
-Discover MCP security risks, OAuth authorization, AI agent access controls and practical strategies to protect enterprise systems and sensitive data
 Read more
 Frequently Asked Questions
 What is Gentex Training Center?
