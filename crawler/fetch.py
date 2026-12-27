@@ -131,7 +131,11 @@ def fetch_html(url: str) -> str:
             resp.raise_for_status()
             return resp.text
         except requests.HTTPError as exc:
-            if resp.status_code == 403:
+            if resp.status_code in (400, 403):
+                # Bot-protection products don't all gate behind a 403 — the
+                # German Embassy Amman site redirects to an Enodia challenge
+                # page that itself 400s (confirmed 2026-12-10), same failure
+                # mode as the known 403s, just a different status code.
                 return _fallback_to_firecrawl(url, exc)
             # A 4xx/5xx status is unlikely to change on immediate retry
             # (e.g. the known 403s on some sources) — fail fast.
