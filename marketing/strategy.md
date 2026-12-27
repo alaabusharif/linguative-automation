@@ -18,6 +18,24 @@ Standing rule:
 
 ## Strategy changes
 
+### 2026-12-21 — Arabic-only posting from the week of Dec 27 onward (Ala-confirmed direction; supersedes the rolling 70/30 EN/AR target)
+
+**Decision:** Starting the week of **2026-12-27, ongoing**, all social posts are in Arabic (native MSA, not translated line-by-line from English). This replaces the rolling 7 EN / 3 AR target in the 2026-11-08 entry below and in `marketing/targeting-organic-2026-11.md` for every slot from that week forward, until Ala changes it again.
+
+**Why:** Ala directly asked for the change in two messages — "Starting the week after upcoming one, we should do Arabic posts" (2026-12-19), then confirmed on 2026-12-21 that this means ongoing from the week of Dec 27, not a one-week change. This was acted on immediately in the Post Design Production routine (first Arabic-window post: #039, Hybrid Meeting Setup) but had not yet been logged here — added during the January monthly calendar run so a later session reading this file doesn't miss it.
+
+**Applies to:** Social/content production, Post Design Production routine, monthly calendar planning, Design Handoff/Content Production Check routines.
+
+**Required downstream behavior:**
+- Build every post from Dec 27 onward in Arabic by default; do not default to English unless Ala says otherwise for a specific slot.
+- The 6 static/4 video rolling-format ratio is unaffected — only the language ratio changes.
+- The 2026-11-08 entry's seven-pillar rotation rules (no pillar over 3 of rolling 14, no adjacent repeats, at least half outside interpretation/AV) still apply, independent of language.
+- This is a language-mix change, not a targeting/segment/buyer-persona change, so it does not by itself require propagation to lead-scouting issue #35 under the synchronization protocol above — flagged here only for completeness and to prevent a future run defaulting back to English.
+
+**Effective:** 2026-12-27 (first Arabic-window concept already built: #039).
+
+**Evidence/source:** Ala's direct messages, 2026-12-19 and 2026-12-21, in the "Take over ChatGPT handoff tasks" project thread.
+
 ### 2026-11-08 — Revenue diversification + organic buyer targeting (Ala-approved direction; proposed implementation)
 
 **Decision:** Stop treating every post as an interpretation/event-technology campaign. Build independent demand across Linguative's verified service lines and customer groups. This supersedes event-heavy *content allocation* in older calendars; it does not remove the one-accountable-partner positioning for integrated multilingual events.

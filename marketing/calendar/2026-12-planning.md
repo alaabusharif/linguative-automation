@@ -62,3 +62,12 @@ The remaining 12 rows (#030–#041) follow the same field structure; full briefs
 ## Status
 
 **PARITY_PASS.** Planning only — no content produced, scheduled, or published from this run. Each row will need its own full brief, real asset, brand QA, and Ala's explicit approval before it can move past CREATIVE_PROPOSED, same as every concept this month. No invented client names, logos, or case studies used anywhere in this file.
+
+## Addendum (added 2026-12-25, during the January monthly calendar run) — actual build deviations from this plan
+
+Flagged across four consecutive Content Production Check runs (2026-12-15 through 2026-12-24): the actual Post Design Production routine deviated from this file's per-slot pillar for two rows, each time after a coordinator-caught pillar-repeat mistake, and each time correctly — not a routine failure:
+
+- **Row #38 (Dec 24, planned: Interpretation):** built instead on an AV-equipment/crew-readiness angle, because Interpretation had already been published 3x on 2026-10-04 and is one of the pillars Ala asked to rotate away from (2026-12-09). See `/mnt/project-files/social-posts/2026-12-24-038-av-equipment/copy.md`.
+- **Row #39 (Dec 27, planned: Event production/management):** built instead on Hybrid Meeting Setup, because Event production had already been used 3x within about a month counting the Dec 15 article "What Multilingual Event Production Involves." See `/mnt/project-files/social-posts/2026-12-27-039-hybrid-meetings/copy.md`.
+
+**Row #38 and #39 pillar labels in the table above are therefore stale** relative to what was actually built, scheduled and (for #38) published. This file is left unedited above (it's a planning snapshot, not a build log) — treat the table's pillar column as a starting suggestion for any future reference to this month, and check the linked `copy.md` files or `/mnt/project-files/social-posts/handled-designs.md` for what was actually produced. January's calendar (`marketing/calendar/2027-01-planning.md`) carries this caveat forward explicitly so it doesn't need rediscovering every run.
