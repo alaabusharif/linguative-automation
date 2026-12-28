@@ -39,6 +39,11 @@ most often missed)
   `linguative.net` and `info@linguative.net` at minimum, placed near the
   logo/tagline. A design with no way to follow up is incomplete, whatever
   else it gets right.
+- Contact line size/placement (Ala, standing rule, 2026-12-28): always
+  larger than a small fine-print footnote, and horizontally centered
+  across the canvas — never small and left/right-aligned at a fixed
+  margin. Apply this on every design by default, not only after Ala
+  flags it on a specific post.
 - Equipment: never name or visibly show any AV/interpretation equipment
   brand other than Bosch DICENTIS or Bosch INTEGRUS. Describe other gear
   generically.
