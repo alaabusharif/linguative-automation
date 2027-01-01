@@ -1,4 +1,9 @@
 Events
+Date
+Today
+Weekend
+Next week
+This month
 December 2026
 Sun
 Mon
@@ -49,6 +54,7 @@ Sat
 7
 8
 9
+Reset date
 Online events only
 - No events fit your search criteria -
 |
@@ -65,3 +71,24 @@ Event series:
 {{item.series_text}}
 ,
 Details
+Information and services
+Contact
+Goethe-Institut Jordanien
+5, Abdel Mun'im Al Rifa'i St.
+Jabal Amman, P.O.Box 1676
+Amman 11118
+Jordan
+Tel.
++962 6 464-1993/-9270/-1997
+info-amman@goethe.de
+Helpful links
+Mein Goethe.de
+Whistleblowing system
+Newsletter
+Further websites
+Institutes worldwide
+Community “Deutsch für dich”
+Magazin Zeitgeister
+Linkssammlung
+Data protection and accessibility
+Privacy settings
